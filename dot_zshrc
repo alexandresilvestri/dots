@@ -45,7 +45,7 @@ source <(fzf --zsh)
 
 # --- Arch --- #
 alias arch="sudo pacman"
-alias update="sudo pacman -Syyuu && yay -Syyuu"
+alias update="sudo pacman -Syyuu && yay -Syu"
 alias ff="fastfetch"
 alias inspect="stat . && du -sh ."
 # --- Git Shortcuts ---
