@@ -7,7 +7,6 @@
   "permissions": {
     "defaultMode": "auto"
   },
-  "model": "opus",
   "skillOverrides": {
     "sentry-cli": "off",
     "anthropic-skills:docx": "off",
@@ -145,7 +144,7 @@
     "frontend-design@claude-plugins-official": true,
     "chrome-devtools-mcp@claude-plugins-official": true,
     "plannotator@plannotator": true,
-    "superpowers@claude-plugins-official": false,
+    "superpowers@claude-plugins-official": true,
     "sentry@claude-plugins-official": false,
     "design@synced": false,
     "engineering@synced": false,
@@ -155,7 +154,8 @@
     "pdf-viewer@synced": false,
     "github@synced": false,
     "postman@claude-plugins-official": false,
-    "typescript-lsp@claude-plugins-official": true
+    "typescript-lsp@claude-plugins-official": true,
+    "plannotator-run@plannotator": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -169,6 +169,12 @@
       "source": {
         "source": "github",
         "repo": "backnotprop/plannotator"
+      }
+    },
+    "superpowers-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers-marketplace"
       }
     }
   },
@@ -185,14 +191,15 @@
       "effortLevel": "high"
     }
   },
+  "advisorModel": "fable",
   "tui": "fullscreen",
   "theme": "dark-ansi",
   "editorMode": "vim",
   "verbose": false,
   "preferredNotifChannel": "kitty",
+  "idleCompaction": false,
   "switchModelsOnFlag": false,
   "remoteControlAtStartup": false,
   "inputNeededNotifEnabled": true,
-  "agentPushNotifEnabled": true,
-  "idleCompaction": false
+  "agentPushNotifEnabled": true
 }
