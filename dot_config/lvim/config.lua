@@ -63,3 +63,36 @@ dap.configurations.rust = {
   },
 }
 
+
+dap.adapters["pwa-node"] = {
+  type = "server",
+  host = "localhost",
+  port = "${port}",
+  executable = {
+    command = vim.fn.stdpath("data") .. "/mason/bin/js-debug-adapter",
+    args = { "${port}" },
+  },
+}
+
+for _, lang in ipairs({ "typescript", "javascript" }) do
+  dap.configurations[lang] = {
+    {
+      type = "pwa-node",
+      request = "launch",
+      name = "Rodar arquivo atual (tsx)",
+      program = "${file}",
+      cwd = "${workspaceFolder}",
+      runtimeExecutable = "node",
+      runtimeArgs = { "--import", "tsx" },
+      sourceMaps = true,
+      skipFiles = { "<node_internals>/**", "node_modules/**" },
+    },
+    {
+      type = "pwa-node",
+      request = "attach",
+      name = "Anexar a processo (--inspect)",
+      processId = require("dap.utils").pick_process,
+      cwd = "${workspaceFolder}",
+    },
+  }
+end
