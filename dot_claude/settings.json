@@ -147,7 +147,7 @@
         ]
       },
       {
-        "matcher": "mcp__aws-mcp__.*",
+        "matcher": "Monitor|mcp__aws-mcp__.*",
         "hooks": [
           {
             "type": "command",

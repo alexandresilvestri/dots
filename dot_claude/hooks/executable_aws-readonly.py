@@ -100,6 +100,8 @@ def check_segment(tokens):
     head = os.path.basename(tokens[i])
     if head == "aws":
         check_aws(tokens[i + 1:])
+    elif head == "command" and tokens[i + 1:i + 2] in (["-v"], ["-V"]):
+        return
     elif head in WRAPPERS:
         for j in range(i + 1, len(tokens)):
             if os.path.basename(tokens[j]) == "aws":
@@ -128,7 +130,7 @@ def main():
         tool = data.get("tool_name", "")
         if tool.startswith("mcp__aws-mcp__"):
             deny(f"`{tool}` is disabled. Use read-only aws CLI commands via Bash instead.")
-        if tool == "Bash":
+        if tool in ("Bash", "Monitor"):
             check_command(data.get("tool_input", {}).get("command", ""))
     except Blocked as e:
         deny(f"`{e}` is not a read-only AWS operation.")
