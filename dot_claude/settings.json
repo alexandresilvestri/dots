@@ -138,6 +138,21 @@
           {
             "type": "command",
             "command": "~/.claude/hooks/block-claude-coauthor.sh"
+          },
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/aws-readonly.py",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__aws-mcp__.*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "~/.claude/hooks/aws-readonly.py",
+            "timeout": 10
           }
         ]
       }
@@ -211,10 +226,10 @@
       "effortLevel": "xhigh"
     },
     "claude-opus-5-5": {
-      "effortLevel": "high"
+      "effortLevel": "xhigh"
     }
   },
-  "advisorModel": "fable",
+  "advisorModel": "opus",
   "tui": "fullscreen",
   "theme": "dark-ansi",
   "editorMode": "vim",
