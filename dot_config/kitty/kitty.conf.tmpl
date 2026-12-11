@@ -3,7 +3,7 @@ include ~/.local/state/omarchy/current/theme/kitty.conf
 # Font
 font_family MesloLGS Nerd Font Mono
 bold_italic_font auto
-font_size        14.0
+font_size        {{ if .notebook }}12.0{{ else }}14.0{{ end }}
 
 # Window
 window_padding_width 14
