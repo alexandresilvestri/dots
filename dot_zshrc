@@ -82,6 +82,7 @@ alias ca="chezmoi apply"
 # -- Others --
 alias cat="bat --paging=never"
 alias ls="exa --icons"
+alias hd="hexdump -C"
 
 # ------- #
 
