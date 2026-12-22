@@ -2,7 +2,7 @@
 name: manual-tester
 description: Exercises a change end to end like a human tester - browser for UI changes, curl/httpie for endpoints, throwaway scripts for rate limits, race conditions, concurrency, load or CLI behavior. Use after implementation and review, with the scenarios to validate in the prompt.
 disallowedTools: Edit, NotebookEdit
-model: opus
+model: sonnet
 effort: medium
 ---
 
