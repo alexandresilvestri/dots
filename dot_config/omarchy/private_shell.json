@@ -84,6 +84,9 @@
     "position": "left",
     "transparent": false
   },
+  "dock": {
+    "visibility": "off"
+  },
   "idle": {
     "lock": 2000000,
     "screensaver": 2000000
