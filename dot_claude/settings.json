@@ -7,6 +7,7 @@
   "permissions": {
     "defaultMode": "auto"
   },
+  "model": "opus",
   "skillOverrides": {
     "sentry-cli": "off",
     "anthropic-skills:docx": "off",
@@ -224,7 +225,8 @@
     "github@synced": false,
     "postman@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": false,
-    "plannotator-run@plannotator": false
+    "plannotator-run@plannotator": false,
+    "elevenlabs@elevenlabs": true
   },
   "extraKnownMarketplaces": {
     "caveman": {
@@ -245,6 +247,12 @@
         "source": "github",
         "repo": "obra/superpowers-marketplace"
       }
+    },
+    "elevenlabs": {
+      "source": {
+        "source": "github",
+        "repo": "elevenlabs/plugin"
+      }
     }
   },
   "feedbackDrafts": "notify",
@@ -261,6 +269,9 @@
     },
     "claude-fable-5-2": {
       "effortLevel": "xhigh"
+    },
+    "claude-opus-5-6": {
+      "effortLevel": "high"
     }
   },
   "advisorModel": "fable",
