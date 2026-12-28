@@ -160,6 +160,12 @@
     },
     {
       "serverName": "claude.ai Microsoft 365"
+    },
+    {
+      "serverName": "claude.ai Sentry"
+    },
+    {
+      "serverName": "claude.ai Claude Fleets"
     }
   ],
   "hooks": {
@@ -226,7 +232,8 @@
     "postman@claude-plugins-official": false,
     "typescript-lsp@claude-plugins-official": false,
     "plannotator-run@plannotator": false,
-    "elevenlabs@elevenlabs": true
+    "elevenlabs@elevenlabs": false,
+    "Notion@synced": false
   },
   "extraKnownMarketplaces": {
     "caveman": {
