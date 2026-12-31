@@ -43,7 +43,6 @@
     "aws-well-architected-review": "off",
     "launch-with-aws": "off",
     "signing-in-to-aws": "off",
-    "use-railway": "off",
     "find-skills": "off",
     "plannotator": "off",
     "plannotator-inbox": "off",
