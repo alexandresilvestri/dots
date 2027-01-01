@@ -19,4 +19,6 @@ o.bind("ALT + TAB", "Next workspace", hl.dsp.focus({ workspace = "e+1" }))
 {{ if .notebook -}}
 hl.unbind("SUPER + W")
 o.bind("SUPER + W", "Workspace overview", "hyprctl dispatch hyprexpo:expo toggle")
+
+o.rebind("SUPER + C", "Claude", o.launch_sole("com.anthropic.Claude", "claude-desktop"))
 {{ end -}}
